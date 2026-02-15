@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    //The version of JavaScript to compile to
+    "target": "ES2020",
+
+    //What kind of JavaScript file to output , that means we are using CommonJS modules so TypeScript will output CommonJS modules
+    //TypeScript will compile your code and output JavaScript using the CommonJS module system (require / module.exports).
+    //ES2020 = JavaScript language standard
+    //ES Modules = Module system (import/export)
+    "module": "CommonJS",
+
+    //all my ts source files are inside ./src folder 
+    "rootDir": "./src",
+
+    //After compiling, put all the generated JavaScript files inside the dist folder.
+    "outDir": "./dist",
+
+    //type checking options
+    //Enables all strict type-checking options.
+    //Prevents many runtime crashes.
+    "strict": true,
+
+    //This allows you to use import syntax with CommonJS modules (e.g., import express from "express").
+    //Without this, you would need to use require().
+    "esModuleInterop": true,
+
+    //This tells TypeScript to skip checking the types of files in node_modules.
+    "skipLibCheck": true
+  }
+}
